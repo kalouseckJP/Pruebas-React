@@ -18,7 +18,7 @@ export default function Registro() {
           backgroundAttachment: "fixed",
         }}
       ></div>
-      <div className="z-2 w-[70%] max-w-[1200px] bg-black/80 flex flex-col items-center p-20 md:p-6">
+      <div className="z-2 md:w-7/10 bg-black/80 flex flex-col items-center p-20 md:p-6">
         <Card className="p-2 mb-4 font-bold">
             Esta parte no hace nada, es simplemente un formulario.
         </Card>
@@ -29,7 +29,7 @@ export default function Registro() {
         <form
           action="registro.php"
           method="POST"
-          className="flex flex-col w-1/2 md:w-full"
+          className="flex flex-col md:w-full"
         >
           <h2 className="text-3xl font-bold mb-4">Registro</h2>
 

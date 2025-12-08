@@ -135,7 +135,7 @@ export default function WarThunder() {
             onClick={() => toggleNacion(i)}
           >
             <CardButton highlighted={selected.includes(i)}>
-              <img src={src} alt={`flag-(${i})`} className="p-1.5" />
+              <img src={src} alt={`flag-(${i})`} className="p-2 m-1" />
             </CardButton>
           </button>
         ))}
